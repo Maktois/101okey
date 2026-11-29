@@ -1,0 +1,6 @@
+{
+  "name": "Çınaraltı 101 Okey",
+  "description": "Türkiye'nin gerçek mahalle kıraathanelerinde geçen, derinlikli yapay zekâ rakipleri ve fizik tabanlı taş/ıstaka deneyimi sunan offline 3D 101 Okey oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
